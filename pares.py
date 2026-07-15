@@ -10,4 +10,15 @@ def validar_lista_numeros(entrada):
 
 texto = input("Ingresa una lista de numeros enteros separados por espacios: ")
 lista = validar_lista_numeros(texto)
-print(lista)
+
+pares = []
+impares = []
+
+for numero in lista:
+    if numero % 2 == 0:
+        pares.append(numero)
+    else:
+        impares.append(numero)
+
+print(f"Numeros pares: {pares}")
+print(f"Numeros impares: {impares}")
